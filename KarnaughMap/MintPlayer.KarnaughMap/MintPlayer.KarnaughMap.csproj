@@ -21,7 +21,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="Microsoft.WinForms.Designer.SDK" Version="1.6.0" />
-		<PackageReference Include="MintPlayer.ObservableCollection" Version="11.0.0-rc.1" />
+		<PackageReference Include="MintPlayer.ObservableCollection" Version="11.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
