@@ -30,7 +30,7 @@
 		right long-term shape and is deferred until the public-API-hash tool can classify
 		that change.
 		-->
-		<PackageReference Include="MintPlayer.ObservableCollection" Version="11.0.0-rc.1" />
+		<PackageReference Include="MintPlayer.ObservableCollection" Version="11.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
